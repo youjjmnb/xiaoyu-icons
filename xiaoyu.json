@@ -1,0 +1,198 @@
+{
+  "name": "小鱼动漫图标集",
+  "description": "大肥鱼 Mihomo 脚本策略组动漫图标，正式图标加分类备用",
+  "icons": [
+    {
+      "name": "node-select.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/node-select.png?v=20261221"
+    },
+    {
+      "name": "auto.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/auto.png?v=20261221"
+    },
+    {
+      "name": "non-hk.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/non-hk.png?v=20261221"
+    },
+    {
+      "name": "telegram.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/telegram.png?v=20261221"
+    },
+    {
+      "name": "telegram-backup.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/telegram-backup.png?v=20261221"
+    },
+    {
+      "name": "chatgpt.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/chatgpt.png?v=20261221"
+    },
+    {
+      "name": "claude.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/claude.png?v=20261221"
+    },
+    {
+      "name": "muse.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/muse.png?v=20261221"
+    },
+    {
+      "name": "github.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/github.png?v=20261221"
+    },
+    {
+      "name": "youtube.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/youtube.png?v=20261221"
+    },
+    {
+      "name": "netflix.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/netflix.png?v=20261221"
+    },
+    {
+      "name": "tiktok.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/tiktok.png?v=20261221"
+    },
+    {
+      "name": "steam.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/steam.png?v=20261221"
+    },
+    {
+      "name": "discord.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/discord.png?v=20261221"
+    },
+    {
+      "name": "instagram.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/instagram.png?v=20261221"
+    },
+    {
+      "name": "hongkong.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/hongkong.png?v=20261221"
+    },
+    {
+      "name": "taiwan.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/taiwan.png?v=20261221"
+    },
+    {
+      "name": "japan.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/japan.png?v=20261221"
+    },
+    {
+      "name": "usa.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/usa.png?v=20261221"
+    },
+    {
+      "name": "singapore.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/singapore.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-chatgpt.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/chatgpt.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-claude-v2.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/claude-v2.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-claude.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/claude.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-muse-v2.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse-v2.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-muse-v3.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse-v3.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-muse-v4.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse-v4.png?v=20261221"
+    },
+    {
+      "name": "backup-ai-muse.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-discord.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/discord.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-github.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/github.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-instagram.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/instagram.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-netflix.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/netflix.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-steam.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/steam.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-telegram-backup.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram-backup.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-telegram-v2.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram-v2.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-telegram-v3.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram-v3.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-telegram.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-tiktok.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/tiktok.png?v=20261221"
+    },
+    {
+      "name": "backup-apps-youtube.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/youtube.png?v=20261221"
+    },
+    {
+      "name": "backup-regions-hongkong.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/hongkong.png?v=20261221"
+    },
+    {
+      "name": "backup-regions-japan.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/japan.png?v=20261221"
+    },
+    {
+      "name": "backup-regions-singapore.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/singapore.png?v=20261221"
+    },
+    {
+      "name": "backup-regions-taiwan.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/taiwan.png?v=20261221"
+    },
+    {
+      "name": "backup-regions-usa.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/usa.png?v=20261221"
+    },
+    {
+      "name": "backup-system-auto.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/auto.png?v=20261221"
+    },
+    {
+      "name": "backup-system-node-select-v2.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/node-select-v2.png?v=20261221"
+    },
+    {
+      "name": "backup-system-node-select.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/node-select.png?v=20261221"
+    },
+    {
+      "name": "backup-system-non-hk.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/non-hk.png?v=20261221"
+    },
+    {
+      "name": "backup-system-non-hk.png",
+      "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/non-hk.png?v=20261221"
+    }
+  ]
+}
