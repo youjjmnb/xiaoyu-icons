@@ -3,191 +3,191 @@
   "description": "大肥鱼 Mihomo 脚本策略组动漫图标，正式图标加分类备用",
   "icons": [
     {
-      "name": "节点选择",
+      "name": "节点选择.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/node-select.png?v=20261221"
     },
     {
-      "name": "自动选择",
+      "name": "自动选择.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/auto.png?v=20261221"
     },
     {
-      "name": "非港",
+      "name": "非港.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/non-hk.png?v=20261221"
     },
     {
-      "name": "Telegram",
+      "name": "Telegram.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/telegram.png?v=20261221"
     },
     {
-      "name": "Telegram备用",
+      "name": "Telegram备用.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/telegram-backup.png?v=20261221"
     },
     {
-      "name": "ChatGPT",
+      "name": "ChatGPT.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/chatgpt.png?v=20261221"
     },
     {
-      "name": "Claude",
+      "name": "Claude.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/claude.png?v=20261221"
     },
     {
-      "name": "Muse",
+      "name": "Muse.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/muse.png?v=20261221"
     },
     {
-      "name": "GitHub",
+      "name": "GitHub.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/github.png?v=20261221"
     },
     {
-      "name": "YouTube",
+      "name": "YouTube.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/youtube.png?v=20261221"
     },
     {
-      "name": "Netflix",
+      "name": "Netflix.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/netflix.png?v=20261221"
     },
     {
-      "name": "TikTok",
+      "name": "TikTok.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/tiktok.png?v=20261221"
     },
     {
-      "name": "Steam",
+      "name": "Steam.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/steam.png?v=20261221"
     },
     {
-      "name": "Discord",
+      "name": "Discord.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/discord.png?v=20261221"
     },
     {
-      "name": "Instagram",
+      "name": "Instagram.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/instagram.png?v=20261221"
     },
     {
-      "name": "香港",
+      "name": "香港.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/hongkong.png?v=20261221"
     },
     {
-      "name": "台湾",
+      "name": "台湾.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/taiwan.png?v=20261221"
     },
     {
-      "name": "日本",
+      "name": "日本.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/japan.png?v=20261221"
     },
     {
-      "name": "美国",
+      "name": "美国.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/usa.png?v=20261221"
     },
     {
-      "name": "新加坡",
+      "name": "新加坡.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/icons/singapore.png?v=20261221"
     },
     {
-      "name": "备用-AI-ChatGPT",
+      "name": "备用-AI-ChatGPT.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/chatgpt.png?v=20261221"
     },
     {
-      "name": "备用-AI-Claude新版",
+      "name": "备用-AI-Claude新版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/claude-v2.png?v=20261221"
     },
     {
-      "name": "备用-AI-Claude旧版",
+      "name": "备用-AI-Claude旧版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/claude.png?v=20261221"
     },
     {
-      "name": "备用-AI-Muse二版",
+      "name": "备用-AI-Muse二版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse-v2.png?v=20261221"
     },
     {
-      "name": "备用-AI-Muse三版",
+      "name": "备用-AI-Muse三版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse-v3.png?v=20261221"
     },
     {
-      "name": "备用-AI-Muse四版",
+      "name": "备用-AI-Muse四版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse-v4.png?v=20261221"
     },
     {
-      "name": "备用-AI-Muse旧版",
+      "name": "备用-AI-Muse旧版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/ai/muse.png?v=20261221"
     },
     {
-      "name": "备用-应用-Discord",
+      "name": "备用-应用-Discord.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/discord.png?v=20261221"
     },
     {
-      "name": "备用-应用-GitHub",
+      "name": "备用-应用-GitHub.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/github.png?v=20261221"
     },
     {
-      "name": "备用-应用-Instagram",
+      "name": "备用-应用-Instagram.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/instagram.png?v=20261221"
     },
     {
-      "name": "备用-应用-Netflix",
+      "name": "备用-应用-Netflix.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/netflix.png?v=20261221"
     },
     {
-      "name": "备用-应用-Steam",
+      "name": "备用-应用-Steam.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/steam.png?v=20261221"
     },
     {
-      "name": "备用-应用-Telegram备用图",
+      "name": "备用-应用-Telegram备用图.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram-backup.png?v=20261221"
     },
     {
-      "name": "备用-应用-Telegram二版",
+      "name": "备用-应用-Telegram二版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram-v2.png?v=20261221"
     },
     {
-      "name": "备用-应用-Telegram三版",
+      "name": "备用-应用-Telegram三版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram-v3.png?v=20261221"
     },
     {
-      "name": "备用-应用-Telegram",
+      "name": "备用-应用-Telegram.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/telegram.png?v=20261221"
     },
     {
-      "name": "备用-应用-TikTok",
+      "name": "备用-应用-TikTok.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/tiktok.png?v=20261221"
     },
     {
-      "name": "备用-应用-YouTube",
+      "name": "备用-应用-YouTube.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/apps/youtube.png?v=20261221"
     },
     {
-      "name": "备用-地区-香港",
+      "name": "备用-地区-香港.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/hongkong.png?v=20261221"
     },
     {
-      "name": "备用-地区-日本",
+      "name": "备用-地区-日本.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/japan.png?v=20261221"
     },
     {
-      "name": "备用-地区-新加坡",
+      "name": "备用-地区-新加坡.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/singapore.png?v=20261221"
     },
     {
-      "name": "备用-地区-台湾",
+      "name": "备用-地区-台湾.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/taiwan.png?v=20261221"
     },
     {
-      "name": "备用-地区-美国",
+      "name": "备用-地区-美国.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/regions/usa.png?v=20261221"
     },
     {
-      "name": "备用-系统-自动选择",
+      "name": "备用-系统-自动选择.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/auto.png?v=20261221"
     },
     {
-      "name": "备用-系统-节点选择二版",
+      "name": "备用-系统-节点选择二版.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/node-select-v2.png?v=20261221"
     },
     {
-      "name": "备用-系统-节点选择",
+      "name": "备用-系统-节点选择.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/node-select.png?v=20261221"
     },
     {
-      "name": "备用-系统-非港",
+      "name": "备用-系统-非港.png",
       "url": "https://raw.githubusercontent.com/youjjmnb/xiaoyu-icons/main/backup/system/non-hk.png?v=20261221"
     }
   ]
